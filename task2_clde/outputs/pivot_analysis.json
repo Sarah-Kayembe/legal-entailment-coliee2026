@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "total_cases": 100,
+    "correct": 97,
+    "wrong": 3,
+    "accuracy": 0.97,
+    "wrong_where_gold_has_more_pivots": 1,
+    "pct_wrong_gold_richer": 33.33333333333333,
+    "avg_pivot_count_correct_gold": 2.4742268041237114,
+    "avg_pivot_count_wrong_gold": 1.6666666666666667,
+    "avg_pivot_count_wrong_pred": 1.6666666666666667,
+    "most_missed_categories": [
+      [
+        "conditional",
+        1
+      ],
+      [
+        "negation",
+        1
+      ],
+      [
+        "obligation",
+        1
+      ]
+    ],
+    "most_missed_tokens": [
+      [
+        "when",
+        1
+      ],
+      [
+        "where",
+        1
+      ],
+      [
+        "is not",
+        1
+      ],
+      [
+        "within",
+        1
+      ],
+      [
+        "must",
+        1
+      ]
+    ]
+  },
+  "wrong_cases": [
+    {
+      "cid": "1004",
+      "pred_pid": "058",
+      "gold_pid": "056",
+      "pred_pivots": {
+        "conditional": [
+          "unless"
+        ],
+        "negation": [
+          "not be",
+          "is not"
+        ]
+      },
+      "gold_pivots": {
+        "conditional": [
+          "when"
+        ]
+      },
+      "pred_pivot_count": 3,
+      "gold_pivot_count": 1,
+      "gold_has_more_pivots": false,
+      "missed_categories": []
+    },
+    {
+      "cid": "1025",
+      "pred_pid": "056",
+      "gold_pid": "019",
+      "pred_pivots": {
+        "temporal": [
+          "upon"
+        ]
+      },
+      "gold_pivots": {
+        "conditional": [
+          "where"
+        ],
+        "negation": [
+          "is not"
+        ],
+        "temporal": [
+          "within"
+        ]
+      },
+      "pred_pivot_count": 1,
+      "gold_pivot_count": 3,
+      "gold_has_more_pivots": true,
+      "missed_categories": [
+        "conditional",
+        "negation"
+      ]
+    },
+    {
+      "cid": "968",
+      "pred_pid": "014",
+      "gold_pid": "048",
+      "pred_pivots": {
+        "negation": [
+          "not be"
+        ]
+      },
+      "gold_pivots": {
+        "obligation": [
+          "must"
+        ]
+      },
+      "pred_pivot_count": 1,
+      "gold_pivot_count": 1,
+      "gold_has_more_pivots": false,
+      "missed_categories": [
+        "obligation"
+      ]
+    }
+  ]
+}

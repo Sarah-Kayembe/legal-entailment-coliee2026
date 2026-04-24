@@ -1,0 +1,304 @@
+{
+  "mbert": {
+    "document_max": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "document_mean": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "document_topk": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "paragraph_max": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "paragraph_mean": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "paragraph_topk": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "sentence_max": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "sentence_mean": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "sentence_topk": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "token_max": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "token_mean": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "token_topk": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    }
+  },
+  "xlm-roberta": {
+    "document_max": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "document_mean": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "document_topk": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "paragraph_max": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "paragraph_mean": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "paragraph_topk": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "sentence_max": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "sentence_mean": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "sentence_topk": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "token_max": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "token_mean": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    },
+    "token_topk": {
+      "f1": 0.3364,
+      "precision": 0.2534,
+      "recall": 0.5,
+      "accuracy": 0.5068
+    }
+  },
+  "deberta": {
+    "document_max": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "document_mean": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "document_topk": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "paragraph_max": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "paragraph_mean": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "paragraph_topk": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "sentence_max": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "sentence_mean": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "sentence_topk": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "token_max": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "token_mean": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    },
+    "token_topk": {
+      "f1": 0.3303,
+      "precision": 0.2466,
+      "recall": 0.5,
+      "accuracy": 0.4932
+    }
+  },
+  "legalbert": {
+    "document_max": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "document_mean": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "document_topk": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "paragraph_max": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "paragraph_mean": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "paragraph_topk": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "sentence_max": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "sentence_mean": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "sentence_topk": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "token_max": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "token_mean": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    },
+    "token_topk": {
+      "f1": 0.3665,
+      "precision": 0.7569,
+      "recall": 0.5139,
+      "accuracy": 0.5205
+    }
+  },
+  "deepseek": {
+    "f1": 0.7671,
+    "accuracy": 0.7671,
+    "precision": 0.7673,
+    "recall": 0.7673
+  }
+}

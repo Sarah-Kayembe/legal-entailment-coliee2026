@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
+task2_clde/models/
+*.log
+!task4_slte/logs/task4_server_run.log
+!task4_slte/logs/task4_full_run.log
+!task4_slte/logs/task4_run.log

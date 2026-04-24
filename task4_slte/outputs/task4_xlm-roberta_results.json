@@ -1,0 +1,379 @@
+{
+  "model": "xlm-roberta",
+  "test_file": "R06",
+  "n_test": 73,
+  "f1_macro": 0.3303,
+  "precision": 0.2466,
+  "recall": 0.5,
+  "accuracy": 0.4932,
+  "train_time_s": 86.25,
+  "infer_time_s": 0.54,
+  "ms_per_pair": 7.38,
+  "predictions": [
+    {
+      "id": "R06-01-A",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-01-E",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-01-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-03-A",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-03-E",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-03-I",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-03-O",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-03-U",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-04-O",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-05-E",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-05-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-05-O",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-05-U",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-06-I",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-06-O",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-10-E",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-10-U",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-12-E",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-12-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-12-U",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-13-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-14-A",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-14-E",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-14-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-14-O",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-14-U",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-15-I",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-15-O",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-16-A",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-16-O",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-16-U",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-17-A",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-17-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-17-O",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-17-U",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-18-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-19-A",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-19-E",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-20-A",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-20-E",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-20-O",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-20-U",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-21-A",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-21-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-22-A",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-22-E",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-22-I",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-22-O",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-22-U",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-23-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-24-A",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-24-E",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-24-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-24-O",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-24-U",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-26-A",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-26-E",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-26-I",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-27-A",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-28-E",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-28-O",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-29-A",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-29-E",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-29-I",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-29-U",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-30-E",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-30-I",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-30-O",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-30-U",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-31-U",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-37-A",
+      "pred": 0,
+      "gold": 1
+    },
+    {
+      "id": "R06-37-E",
+      "pred": 0,
+      "gold": 0
+    },
+    {
+      "id": "R06-37-U",
+      "pred": 0,
+      "gold": 1
+    }
+  ]
+}
